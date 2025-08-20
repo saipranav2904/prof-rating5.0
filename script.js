@@ -19,7 +19,7 @@ function submitRating() {
   };
 
   // Replace with your Web App URL after deployment
-  fetch("YOUR_WEB_APP_URL_HERE", {
+  fetch("https://script.google.com/macros/s/AKfycbxdDb9PrIc5QXjJAg3ChNRpFp65vPt-EeG6U10_1NWGaYUNKQZecd5HkgPgC2w7wREhsg/exec", {
     method: "POST",
     body: JSON.stringify(data)
   })
@@ -33,7 +33,7 @@ function submitRating() {
 
 function loadRatings() {
   // Replace with your Web App URL after deployment
-  fetch("YOUR_WEB_APP_URL_HERE")
+  fetch("https://script.google.com/macros/s/AKfycbxdDb9PrIc5QXjJAg3ChNRpFp65vPt-EeG6U10_1NWGaYUNKQZecd5HkgPgC2w7wREhsg/exec")
     .then(res => res.json())
     .then(data => {
       const resultsDiv = document.getElementById("results");
